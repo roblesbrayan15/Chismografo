@@ -1,0 +1,5 @@
+ENTRE SECRETOS — prototipo multijugador
+Requiere Node.js 18 o superior. Ejecutar: node server.js
+Abrir http://localhost:3000. Para compartir entre teléfonos, publicar el servidor en un alojamiento Node.js con HTTPS y una URL pública. No se necesita instalar dependencias. No abrir index.html directamente.
+El anfitrión crea una sala y comparte el enlace por WhatsApp. Cada jugador se registra con un nombre (no verificado), vota y puede escribir otra respuesta. Todos ven nombres y votos. Solo el anfitrión avanza la ronda. Actualización cada dos segundos. El navegador puede ofrecer instalar la PWA en un alojamiento HTTPS compatible.
+Limitaciones: las salas viven en memoria y se pierden al reiniciar el servidor; no hay autenticación telefónica, moderación, caducidad ni almacenamiento persistente. Los enlaces son invitaciones, no encuestas nativas de WhatsApp. No publicar como servicio de producción sin añadir controles de seguridad, límites de acceso y persistencia.
